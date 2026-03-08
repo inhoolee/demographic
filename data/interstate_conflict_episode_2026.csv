@@ -1,0 +1,11 @@
+episode_id,case_group,display_pair_ko,actor_a_ko,actor_a_en,actor_a_iso3,actor_b_ko,actor_b_en,actor_b_iso3,pair_type,conflict_start_year,active_in_2026_from,end_date,status_asof_2026_03_08,case_bucket_2026,featured_default,headline_rank,source_basis
+usa_irn_2026_ep1,Iran War 2026,미국-이란,미국,United States,USA,이란,Iran,IRN,classic_iac,2026,2026-02-28,,ongoing,started_in_2026_ongoing,1,1,Reuters+CFR
+isr_irn_2026_ep1,Iran War 2026,이스라엘-이란,이스라엘,Israel,ISR,이란,Iran,IRN,classic_iac,2026,2026-02-28,,ongoing,started_in_2026_ongoing,1,2,Reuters+CFR
+rus_ukr_ongoing,Russia-Ukraine War,러시아-우크라이나,러시아,Russia,RUS,우크라이나,Ukraine,UKR,classic_iac_plus_occupation,2014,2026-01-01,,ongoing,carried_into_2026,1,3,War WATCH+Reuters
+usa_ven_2026_ep1,Venezuela Crisis 2026,미국-베네수엘라,미국,United States,USA,베네수엘라,Venezuela,VEN,short_lived_iac,2026,2026-01-03,2026-01-04,ended_recently,started_in_2026_ended,1,4,War WATCH+Reuters
+isr_lbn_ongoing,Israel-Lebanon Hostilities,이스라엘-레바논,이스라엘,Israel,ISR,레바논,Lebanon,LBN,classic_iac,2023,2026-01-01,,ongoing,carried_into_2026,1,5,War WATCH+Reuters
+syr_isr_ongoing,Syria-Israel Occupation and Strikes,시리아-이스라엘,시리아,Syria,SYR,이스라엘,Israel,ISR,occupation_plus_cross_border_strikes,1967,2026-01-01,,ongoing,carried_into_2026,0,6,War WATCH
+syr_tur_ongoing,Syria-Turkiye Occupation,시리아-튀르키예,시리아,Syria,SYR,튀르키예,Turkiye,TUR,occupation_iac,2016,2026-01-01,,ongoing,carried_into_2026,0,7,War WATCH
+eth_sdn_ongoing,Ethiopia-Sudan Border Conflict,에티오피아-수단,에티오피아,Ethiopia,ETH,수단,Sudan,SDN,classic_iac,2020,2026-01-01,,ongoing,carried_into_2026,0,8,War WATCH
+mda_rus_ongoing,Moldova-Russia Transnistria,몰도바-러시아,몰도바,Moldova,MDA,러시아,Russia,RUS,occupation_iac,1992,2026-01-01,,ongoing,carried_into_2026,0,9,War WATCH
+prk_ukr_ongoing,Russia-Ukraine War,북한-우크라이나,북한,North Korea,PRK,우크라이나,Ukraine,UKR,co_belligerent_iac,2024,2026-01-01,,ongoing,carried_into_2026,0,10,War WATCH+Reuters

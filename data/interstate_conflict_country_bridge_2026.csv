@@ -1,0 +1,21 @@
+episode_id,display_pair_ko,iso3,country_ko,country_en,endpoint_order,role
+usa_irn_2026_ep1,미국-이란,USA,미국,United States,1,actor_a
+usa_irn_2026_ep1,미국-이란,IRN,이란,Iran,2,actor_b
+isr_irn_2026_ep1,이스라엘-이란,ISR,이스라엘,Israel,1,actor_a
+isr_irn_2026_ep1,이스라엘-이란,IRN,이란,Iran,2,actor_b
+rus_ukr_ongoing,러시아-우크라이나,RUS,러시아,Russia,1,actor_a
+rus_ukr_ongoing,러시아-우크라이나,UKR,우크라이나,Ukraine,2,actor_b
+usa_ven_2026_ep1,미국-베네수엘라,USA,미국,United States,1,actor_a
+usa_ven_2026_ep1,미국-베네수엘라,VEN,베네수엘라,Venezuela,2,actor_b
+isr_lbn_ongoing,이스라엘-레바논,ISR,이스라엘,Israel,1,actor_a
+isr_lbn_ongoing,이스라엘-레바논,LBN,레바논,Lebanon,2,actor_b
+syr_isr_ongoing,시리아-이스라엘,SYR,시리아,Syria,1,actor_a
+syr_isr_ongoing,시리아-이스라엘,ISR,이스라엘,Israel,2,actor_b
+syr_tur_ongoing,시리아-튀르키예,SYR,시리아,Syria,1,actor_a
+syr_tur_ongoing,시리아-튀르키예,TUR,튀르키예,Turkiye,2,actor_b
+eth_sdn_ongoing,에티오피아-수단,ETH,에티오피아,Ethiopia,1,actor_a
+eth_sdn_ongoing,에티오피아-수단,SDN,수단,Sudan,2,actor_b
+mda_rus_ongoing,몰도바-러시아,MDA,몰도바,Moldova,1,actor_a
+mda_rus_ongoing,몰도바-러시아,RUS,러시아,Russia,2,actor_b
+prk_ukr_ongoing,북한-우크라이나,PRK,북한,North Korea,1,actor_a
+prk_ukr_ongoing,북한-우크라이나,UKR,우크라이나,Ukraine,2,actor_b
